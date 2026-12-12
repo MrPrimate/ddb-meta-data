@@ -1,3 +1,7 @@
+# 1.1.35
+
+- Warcraft books
+
 # 1.1.32
 
 - Arcana Unleashed: Deadfall and Red Wizards Gambit

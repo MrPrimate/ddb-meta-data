@@ -1,0 +1,503 @@
+{
+    "drawings": [],
+    "environment": {
+        "darknessLevel": 0.6,
+        "darknessLock": false,
+        "globalLight": {
+            "enabled": false,
+            "alpha": 0.5,
+            "bright": false,
+            "color": null,
+            "coloration": 1,
+            "luminosity": 0,
+            "saturation": 0,
+            "contrast": 0,
+            "shadows": 0,
+            "darkness": {
+                "min": 0,
+                "max": 1
+            }
+        },
+        "cycle": true,
+        "base": {
+            "hue": 0,
+            "intensity": 0,
+            "luminosity": 0,
+            "saturation": 0,
+            "shadows": 0
+        },
+        "dark": {
+            "hue": 0.7138888888888889,
+            "intensity": 0,
+            "luminosity": -0.25,
+            "saturation": 0,
+            "shadows": 0
+        }
+    },
+    "flags": {
+        "ddb": {
+            "bookCode": "icc",
+            "ddbId": 10032,
+            "cobaltId": null,
+            "parentId": 3048,
+            "contentChunkId": "img--chapter-4-map-the-frozen-throne-player",
+            "notes": [
+                {
+                    "label": "Throne Room of the Lich King",
+                    "flags": {
+                        "ddb": {
+                            "ddbId": 31,
+                            "bookCode": "icc",
+                            "slug": "chapter-5-the-frozen-throne#TheFrozenThrone",
+                            "contentChunkId": "ab70f79c-4eac-41b8-b900-c57353778da6",
+                            "parentId": 3048,
+                            "cobaltId": null,
+                            "slugLink": "heading-icc--throne-room-lich",
+                            "labelName": "Throne Room of the Lich King",
+                            "linkName": "Chapter 5 The Frozen Throne",
+                            "note": true,
+                            "img": false
+                        }
+                    },
+                    "levels": [
+                        "defaultLevel0000"
+                    ],
+                    "texture": {
+                        "src": "icons/svg/book.svg",
+                        "anchorX": 0.5,
+                        "anchorY": 0.5,
+                        "fit": "contain",
+                        "scaleX": 1,
+                        "scaleY": 1,
+                        "tint": "#ffffff",
+                        "alphaThreshold": 0
+                    },
+                    "positions": [
+                        {
+                            "x": 3992,
+                            "y": 2207
+                        }
+                    ],
+                    "iconSize": 50,
+                    "textColor": "#ffffff",
+                    "textAnchor": 1
+                }
+            ],
+            "tokens": [
+                {
+                    "_id": "CZUrIcHl4R2G1vxd",
+                    "name": "Lich King Arthas",
+                    "width": 2,
+                    "height": 2,
+                    "x": 1820,
+                    "y": 2080,
+                    "disposition": -1,
+                    "flags": {
+                        "ddbimporter": {
+                            "quickplayTokenId": "5424d1a5-0141-468a-897d-8b3fa59da1b1",
+                            "ddbEntityId": 6888421,
+                            "ddbType": "MONSTER",
+                            "sourceName": "WoW",
+                            "rawPosition": [
+                                -11.1,
+                                0.6400000000001225
+                            ],
+                            "rawZPosition": 0.03,
+                            "rawHidden": false,
+                            "ddbImageUrl": "https://images.dndbeyond.com/avatars/59705/348/639223434113704687.jpeg?width=128&height=128"
+                        },
+                        "ddbActorFlags": {
+                            "id": 6888421,
+                            "name": "Lich King Arthas"
+                        }
+                    },
+                    "actorLink": false,
+                    "bar1": {
+                        "attribute": "attributes.hp"
+                    },
+                    "elevation": 0,
+                    "level": "defaultLevel0000",
+                    "depth": 1,
+                    "hidden": true,
+                    "actorData": {
+                        "_id": "o8zkkA4l11mr4sKr",
+                        "system": {
+                            "attributes": {
+                                "hp": {
+                                    "value": 500,
+                                    "max": 500,
+                                    "temp": 0
+                                }
+                            }
+                        },
+                        "flags": {}
+                    },
+                    "light": {
+                        "negative": false,
+                        "priority": 0,
+                        "alpha": 0.5,
+                        "angle": 360,
+                        "bright": 0,
+                        "color": null,
+                        "coloration": 1,
+                        "dim": 0,
+                        "attenuation": 0.5,
+                        "luminosity": 0.5,
+                        "saturation": 0,
+                        "contrast": 0,
+                        "shadows": 0,
+                        "animation": {
+                            "type": null,
+                            "speed": 5,
+                            "intensity": 5,
+                            "reverse": false
+                        },
+                        "darkness": {
+                            "min": 0,
+                            "max": 1
+                        }
+                    }
+                },
+                {
+                    "_id": "HsVQkcwm1Oo2nwTB",
+                    "name": "Tirion Fordring",
+                    "width": 1,
+                    "height": 1,
+                    "x": 4160,
+                    "y": 2210,
+                    "disposition": -1,
+                    "flags": {
+                        "ddbimporter": {
+                            "quickplayTokenId": "bc20054e-4418-464a-a3c2-13857ed455b2",
+                            "ddbEntityId": 6888539,
+                            "ddbType": "MONSTER",
+                            "sourceName": "icc",
+                            "rawPosition": [
+                                11.660000000000004,
+                                0.04000000000012245
+                            ],
+                            "rawZPosition": 0.04,
+                            "rawHidden": false,
+                            "ddbImageUrl": "https://images.dndbeyond.com/avatars/59705/981/639235445816773343.jpeg?width=128&height=128"
+                        },
+                        "ddbActorFlags": {
+                            "id": 6888539,
+                            "name": "Tirion Fordring"
+                        }
+                    },
+                    "actorLink": false,
+                    "bar1": {
+                        "attribute": "attributes.hp"
+                    },
+                    "elevation": 0,
+                    "level": "defaultLevel0000",
+                    "depth": 1,
+                    "hidden": true,
+                    "actorData": {
+                        "_id": "HsVQkcwm1Oo2nwTB",
+                        "system": {
+                            "attributes": {
+                                "hp": {
+                                    "value": 202,
+                                    "max": 202,
+                                    "temp": 0
+                                }
+                            }
+                        },
+                        "flags": {}
+                    },
+                    "light": {
+                        "negative": false,
+                        "priority": 0,
+                        "alpha": 0.5,
+                        "angle": 360,
+                        "bright": 0,
+                        "color": null,
+                        "coloration": 1,
+                        "dim": 0,
+                        "attenuation": 0.5,
+                        "luminosity": 0.5,
+                        "saturation": 0,
+                        "contrast": 0,
+                        "shadows": 0,
+                        "animation": {
+                            "type": null,
+                            "speed": 5,
+                            "intensity": 5,
+                            "reverse": false
+                        },
+                        "darkness": {
+                            "min": 0,
+                            "max": 1
+                        }
+                    }
+                }
+            ],
+            "foundryVersion": "14.371",
+            "versions": {
+                "ddbMetaData": {
+                    "name": "Map 5: The Frozen Throne",
+                    "bookCode": "icc",
+                    "contentChunkId": "img--chapter-4-map-the-frozen-throne-player",
+                    "lastUpdate": "1.1.35",
+                    "notes": "1.1.35",
+                    "tokens": "1.1.35",
+                    "walls": "1.1.35",
+                    "lights": "1.1.35",
+                    "drawings": "1.1.35",
+                    "regions": "1.1.35",
+                    "foundry": "14.371"
+                }
+            }
+        },
+        "stairways": {},
+        "perfect-vision": {},
+        "dynamic-illumination": {},
+        "ddbimporter": {
+            "version": "999.0.0"
+        }
+    },
+    "fog": {
+        "mode": 1,
+        "colors": {
+            "explored": null,
+            "unexplored": null
+        }
+    },
+    "grid": {
+        "type": 1,
+        "size": 130,
+        "distance": 5,
+        "units": "ft",
+        "color": "#000000",
+        "alpha": 0,
+        "style": "solidLines",
+        "thickness": 1
+    },
+    "height": 3050,
+    "initial": {
+        "x": null,
+        "y": null,
+        "scale": null
+    },
+    "initialLevel": "defaultLevel0000",
+    "levels": [
+        {
+            "_id": "defaultLevel0000",
+            "name": "Level",
+            "background": {
+                "color": "#283838",
+                "tint": "#ffffff",
+                "alphaThreshold": 0.75
+            },
+            "foreground": {
+                "src": null,
+                "tint": "#ffffff",
+                "alphaThreshold": 0.75
+            },
+            "textures": {
+                "anchorX": 0.5,
+                "anchorY": 0.5,
+                "offsetX": 0,
+                "offsetY": 0,
+                "fit": "fill",
+                "scaleX": 1,
+                "scaleY": 1,
+                "rotation": 0
+            },
+            "elevation": {
+                "bottom": 0,
+                "top": null
+            },
+            "fog": {
+                "src": null
+            },
+            "visibility": {
+                "levels": []
+            },
+            "sort": 0,
+            "flags": {},
+            "_stats": {
+                "coreVersion": "14.370",
+                "systemId": "dnd5e",
+                "systemVersion": "6.0.6",
+                "createdTime": null,
+                "modifiedTime": null,
+                "lastModifiedBy": null,
+                "compendiumSource": null,
+                "duplicateSource": null,
+                "exportSource": null
+            }
+        }
+    ],
+    "lights": [
+        {
+            "elevation": 0,
+            "levels": [],
+            "walls": true,
+            "vision": false,
+            "hidden": false,
+            "config": {
+                "negative": false,
+                "priority": 0,
+                "alpha": 0.1,
+                "angle": 360,
+                "color": "#ffed5e",
+                "coloration": 1,
+                "attenuation": 0.5,
+                "luminosity": 0.5,
+                "saturation": 0,
+                "contrast": 0,
+                "shadows": 0,
+                "animation": {
+                    "type": null,
+                    "speed": 5,
+                    "intensity": 5,
+                    "reverse": false
+                },
+                "darkness": {
+                    "min": 0,
+                    "max": 1
+                },
+                "bright": 3.75,
+                "dim": 7.5
+            },
+            "name": "Ambient Light",
+            "x": 1812,
+            "y": 2291,
+            "rotation": 0,
+            "locked": false,
+            "flags": {}
+        },
+        {
+            "elevation": 0,
+            "levels": [],
+            "walls": true,
+            "vision": false,
+            "hidden": false,
+            "config": {
+                "negative": false,
+                "priority": 0,
+                "alpha": 0.1,
+                "angle": 360,
+                "color": "#ffed5e",
+                "coloration": 1,
+                "attenuation": 0.5,
+                "luminosity": 0.5,
+                "saturation": 0,
+                "contrast": 0,
+                "shadows": 0,
+                "animation": {
+                    "type": null,
+                    "speed": 5,
+                    "intensity": 5,
+                    "reverse": false
+                },
+                "darkness": {
+                    "min": 0,
+                    "max": 1
+                },
+                "bright": 3.75,
+                "dim": 7.5
+            },
+            "name": "Ambient Light",
+            "x": 1820,
+            "y": 2145,
+            "rotation": 0,
+            "locked": false,
+            "flags": {}
+        },
+        {
+            "elevation": 0,
+            "levels": [],
+            "walls": true,
+            "vision": false,
+            "hidden": false,
+            "config": {
+                "negative": false,
+                "priority": 0,
+                "alpha": 0.2,
+                "angle": 360,
+                "color": "#5d92aa",
+                "coloration": 1,
+                "attenuation": 0.5,
+                "luminosity": 0.5,
+                "saturation": 0,
+                "contrast": 0,
+                "shadows": 0,
+                "animation": {
+                    "type": "smokepatch",
+                    "speed": 1,
+                    "intensity": 6,
+                    "reverse": false
+                },
+                "darkness": {
+                    "min": 0,
+                    "max": 1
+                },
+                "bright": 47.5,
+                "dim": 95
+            },
+            "name": "Ambient Light (2)",
+            "x": 3510,
+            "y": 2210,
+            "rotation": 0,
+            "locked": false,
+            "flags": {}
+        },
+        {
+            "elevation": 0,
+            "levels": [],
+            "walls": true,
+            "vision": false,
+            "hidden": false,
+            "config": {
+                "negative": false,
+                "priority": 0,
+                "alpha": 0.2,
+                "angle": 360,
+                "color": "#86b4c4",
+                "coloration": 1,
+                "attenuation": 0.5,
+                "luminosity": 0.5,
+                "saturation": 0,
+                "contrast": 0,
+                "shadows": 0,
+                "animation": {
+                    "type": "dome",
+                    "speed": 5,
+                    "intensity": 5,
+                    "reverse": false
+                },
+                "darkness": {
+                    "min": 0,
+                    "max": 1
+                },
+                "bright": 7.5,
+                "dim": 8
+            },
+            "name": "Ambient Light",
+            "x": 3989,
+            "y": 2210,
+            "rotation": 5,
+            "locked": false,
+            "flags": {}
+        }
+    ],
+    "name": "Map 5: The Frozen Throne",
+    "navName": "The Frozen Throne",
+    "navOrder": 0,
+    "padding": 0.25,
+    "regions": [],
+    "shiftX": 32,
+    "shiftY": 28,
+    "tokenVision": true,
+    "transition": {
+        "type": null,
+        "duration": 1500,
+        "activeOnly": false
+    },
+    "walls": [],
+    "weather": "",
+    "width": 4098
+}
